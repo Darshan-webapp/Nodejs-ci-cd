@@ -38,5 +38,5 @@ jobs:
         with:
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/nodejs-ci-cd:latest
-            ${{ secrets.DOCKERHUB_USERNAME }}/nodejs-ci-cd:${{ github.sha }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/node-js-ci-cd:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/node-js-ci-cd:${{ github.sha }}
